@@ -48,3 +48,12 @@
 - [Online Self-Supervised Thermal Water Segmentation for Aerial Vehicles](https://connorlee77.github.io/publications/thermal-water-segmentation/): IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2023) — IROS Best Paper Award on Agri-Robotics (Finalist) | [arXiv:2307.09027](https://arxiv.org/abs/2307.09027) | [Code](https://github.com/connorlee77/uav-thermal-water-segmentation)
 - [A Seasonally Invariant Deep Transform for Visual Terrain-Relative Navigation](https://connorlee77.github.io/publications/seasonally-invariant-vtrn/): Science Robotics (2021) | [Code](https://github.com/connorlee77/seasonally-invariant-image-transform)
 - [Vision-based Obstacle Avoidance for Micro Air Vehicles using an Egocylindrical Depth Map](https://connorlee77.github.io/publications/egocylindrical-obstacle-avoidance/): International Symposium on Experimental Robotics (2016)
+
+## Academic Service (Peer Reviewer)
+- AAAS Science Robotics
+- IEEE Transactions on Robotics (TRO)
+- IEEE Robotics and Automation Letters (RAL)
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+- IEEE International Conference on Robotics and Automation (ICRA)
+- IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- International Symposium on Robotics Research (ISRR)

@@ -160,3 +160,12 @@ Connor Lee is a Software Engineer at Google Labs working at the intersection of 
 - **2023-10-03:** Our paper Online Self-Supervised Thermal Water Segmentation for Aerial Vehicles received the IROS 2023 Best Paper Award on Agri-Robotics (Finalist).
 - **2023-10-02:** Presenting our paper Online Self-Supervised Thermal Water Segmentation for Aerial Vehicles at IROS 2023 in Detroit.
 - **2023-01-16:** Our Thermal UDA paper was accepted by ICRA 2023.
+
+## Academic Service (Peer Reviewer)
+- AAAS Science Robotics
+- IEEE Transactions on Robotics (TRO)
+- IEEE Robotics and Automation Letters (RAL)
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+- IEEE International Conference on Robotics and Automation (ICRA)
+- IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- International Symposium on Robotics Research (ISRR)
