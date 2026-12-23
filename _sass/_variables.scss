@@ -1,39 +1,52 @@
 /*******************************************************************************
- * Variables used throughout the theme.
- * To adjust anything, simply edit the variables below and rebuild the theme.
+ * Variables
  ******************************************************************************/
 
-// Colors
-$red-color: #ff3636 !default;
-$red-color-dark: #b71c1c !default;
-$orange-color: #f29105 !default;
-$blue-color: #0076df !default;
-$blue-color-dark: #00369f !default;
-$cyan-color: #2698ba !default;
-$light-cyan-color: lighten($cyan-color, 25%);
-$green-color: #00ab37 !default;
-$green-color-lime: #b7d12a !default;
-$green-color-dark: #009f06 !default;
-$green-color-light: #ddffdd !default;
-$green-color-bright: #11d68b !default;
-$purple-color: #b509ac !default;
-$light-purple-color: lighten($purple-color, 25%);
-$pink-color: #f92080 !default;
-$pink-color-light: #ffdddd !default;
-$yellow-color: #efcc00 !default;
+// Accent & neutral palette
+$red-color: #c53030 !default;
+$red-color-dark: #9b2c2c !default;
+$orange-color: #c05621 !default;
+$blue-color: #0066cc !default;
+$blue-color-dark: #004c99 !default;
+$cyan-color: #0e7490 !default;
+$light-cyan-color: #cffafe !default;
+$green-color: #15803d !default;
+$green-color-lime: #84cc16 !default;
+$green-color-dark: #166534 !default;
+$green-color-light: #dcfce7 !default;
+$green-color-bright: #22c55e !default;
+$purple-color: #6d28d9 !default;
+$light-purple-color: #ede9fe !default;
+$pink-color: #be185d !default;
+$pink-color-light: #fce7f3 !default;
+$yellow-color: #ca8a04 !default;
 
-$grey-color: #828282 !default;
-$grey-color-light: lighten($grey-color, 40%);
-$grey-color-dark: #1c1c1d;
-$grey-900: #212529;
+// Neutral grayscale
+$neutral-50: #fafafa !default;
+$neutral-100: #f4f4f5 !default;
+$neutral-200: #e4e4e7 !default;
+$neutral-300: #d4d4d8 !default;
+$neutral-400: #a1a1aa !default;
+$neutral-500: #71717a !default;
+$neutral-600: #52525b !default;
+$neutral-700: #3f3f46 !default;
+$neutral-900: #18181b !default;
 
+// Legacy aliases
+$grey-color: $neutral-500 !default;
+$grey-color-light: $neutral-200 !default;
+$grey-color-dark: $neutral-900 !default;
+$grey-900: $neutral-900 !default;
 $white-color: #ffffff !default;
-$black-color: #000000 !default;
+$black-color: $neutral-900 !default;
 
-// Theme colors
+$code-bg-color-light: $neutral-50 !default;
+$code-bg-color-dark: $neutral-900 !default;
 
-$code-bg-color-light: rgba($purple-color, 0.05);
-$code-bg-color-dark: #2c3237 !default;
+// Typography
+$font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !default;
+$font-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !default;
+$font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !default;
 
-// Font awesome location
+// Font Awesome location
 $fa-font-path: "../webfonts";

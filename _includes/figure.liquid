@@ -1,18 +1,13 @@
 {% assign img_path = include.path | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.tiff' | remove: '.gif' %}
 
-<figure>
+<figure class="site-figure{% if include.figure_class %} {{ include.figure_class }}{% endif %}">
   <picture>
-    <!-- Auto scaling with imagemagick -->
-    <!--
-      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
-      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
-    -->
     {% if site.imagemagick.enabled %}
       <source
         class="responsive-img-srcset"
-        srcset="{% for i in site.imagemagick.widths %}{{ img_path | relative_url }}-{{ i }}.webp {{i}}w,{% endfor %}"
+        srcset="{% for i in site.imagemagick.widths %}{{ img_path | relative_url }}-{{ i }}.webp {{ i }}w,{% endfor %}"
         {% if include.sizes %}
-          sizes="{{include.sizes}}"
+          sizes="{{ include.sizes }}"
         {% else %}
           sizes="95vw"
         {% endif %}
@@ -24,38 +19,25 @@
       {% if include.class %}
         class="{{ include.class }}"
       {% endif %}
-      {% if include.width %}
-        width="{{ include.width }}"
-      {% else %}
-        width="100%"
-      {% endif %}
-      {% if include.height %}
-        height="{{ include.height }}"
-      {% else %}
-        height="auto"
-      {% endif %}
-      {% if include['min-width'] %}
-        min-width="{{ include.min-width }}"
-      {% endif %}
-      {% if include['min-height'] %}
-        min-height="{{ include.min-height }}"
-      {% endif %}
-      {% if include['max-width'] %}
-        max-width="{{ include.max-width }}"
-      {% endif %}
-      {% if include['max-height'] %}
-        max-height="{{ include.max-height }}"
-      {% endif %}
       {% if include.alt %}
-        alt="{{ include.alt }}"
+        alt="{{ include.alt | escape }}"
+      {% else %}
+        alt=""
       {% endif %}
       {% if include.title %}
-        title="{{ include.title }}"
+        title="{{ include.title | escape }}"
+      {% endif %}
+      {% if include.priority %}
+        loading="eager"
+        fetchpriority="high"
+      {% else %}
+        loading="lazy"
+        decoding="async"
       {% endif %}
       {% if include.zoomable %}
         data-zoomable
       {% endif %}
-      onerror="this.onerror=null; $('.responsive-img-srcset').remove();"
+      onerror="this.onerror=null; if (this.parentElement) { this.parentElement.querySelectorAll('.responsive-img-srcset').forEach(function(el){ el.remove(); }); }"
     >
   </picture>
 

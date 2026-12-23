@@ -1,0 +1,61 @@
+---
+permalink: /llms-full.txt
+layout: none
+sitemap: false
+---
+# Connor Lee — Complete Research Dossier
+
+> Software Engineer at Google Labs (Google Beam, formerly Project Starline) and robotics & computer vision researcher. Ph.D. and M.S. in Space Engineering (GALCIT) and B.S. in Computer Science from the California Institute of Technology (Caltech).
+
+## Canonical Identity
+- **Name:** Connor Lee (published as Connor Lee, Connor T. Lee, Connor Tinghan Lee)
+- **Website:** {{ site.url }}/
+- **ORCID:** https://orcid.org/{{ site.orcid_id }}
+- **Google Scholar:** https://scholar.google.com/citations?user={{ site.scholar_userid }}
+- **Semantic Scholar:** https://www.semanticscholar.org/author/{{ site.semanticscholar_id }}
+- **DBLP:** {{ site.dblp_url }}
+- **OpenAlex:** https://openalex.org/{{ site.openalex_id }}
+- **GitHub:** https://github.com/{{ site.github_username }}
+- **LinkedIn:** https://www.linkedin.com/in/{{ site.linkedin_username }}
+- **X:** https://x.com/{{ site.x_username }}
+
+## Biography
+Connor Lee is a Software Engineer at Google Labs working at the intersection of computer vision, machine learning, and controls for Google Beam (formerly Project Starline). He earned his Ph.D. and M.S. in Space Engineering and his B.S. in Computer Science from the California Institute of Technology (Caltech), where he conducted research in the Autonomous Robotics and Controls Laboratory (ARCL) on computer vision, thermal and multimodal perception, and robot localization. Previously, he held roles at Google AR (motion tracking for augmented reality devices), Apple (self-supervised learning for Siri Visual Intelligence), and Microsoft (Microsoft Entra — identity and secure access).
+
+## Complete Publications, Thesis & Patent
+{%- assign paper_pages = site.pages | where_exp: "p", "p.entry" -%}
+{%- assign sorted_papers = paper_pages | sort: "entry.year" | reverse -%}
+{%- for p in sorted_papers -%}
+{%- assign e = p.entry -%}
+{%- assign venue = e.journal | default: e.booktitle | default: e.school | default: e.howpublished | strip %}
+
+### {{ e.title | strip }}
+- **Page:** {{ site.url }}{{ p.url }}
+- **Type:** {{ e.abbr | default: e.type }}
+- **Authors:** {% for a in e.author_array %}{{ a.first | remove: '*' | strip }} {{ a.last | remove: '*' | strip }}{% unless forloop.last %}, {% endunless %}{% endfor %}
+- **Venue:** {{ venue }} ({% if e.month %}{{ e.month | capitalize }} {% endif %}{{ e.year }}){% if e.volume != blank %}, Vol. {{ e.volume }}{% if e.number != blank %}({{ e.number }}){% endif %}{% endif %}{% if e.pages != blank %}, pp. {{ e.pages }}{% endif %}
+{%- if e.highlight %}
+- **Recognition:** {{ e.highlight }}
+{%- endif -%}
+{%- if e.arxiv %}
+- **arXiv:** https://arxiv.org/abs/{{ e.arxiv }}
+{%- endif -%}
+{%- if e.doi %}
+- **DOI:** https://doi.org/{{ e.doi }}
+{%- endif -%}
+{%- if e.html %}
+- **External Link:** {{ e.html }}
+{%- endif -%}
+{%- if e.code %}
+- **Code Repository:** {{ e.code }}
+{%- endif -%}
+{%- if e.abstract %}
+- **Abstract:** {{ e.abstract | strip_newlines | strip }}
+{%- endif -%}
+{%- endfor %}
+
+## Recent News
+{%- assign news_items = site.news | reverse -%}
+{%- for item in news_items %}
+- **{{ item.date | date: '%Y-%m-%d' }}:** {{ item.content | strip_html | strip_newlines | strip }}
+{%- endfor %}

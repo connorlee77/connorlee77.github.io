@@ -1,11 +1,39 @@
 /******************************************************************************
- * Content
+ * Core Layout & Page Shell
  ******************************************************************************/
 
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
-  padding-bottom: 70px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: $font-sans;
+  font-size: 1rem;
+  line-height: 1.68;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
+  padding-bottom: 70px;
 
   h1,
   h2,
@@ -13,41 +41,69 @@ body {
   h4,
   h5,
   h6 {
-    scroll-margin-top: 66px;
+    font-family: $font-heading;
+    letter-spacing: -0.02em;
+    scroll-margin-top: 84px;
   }
 }
 
 body.fixed-top-nav {
-  // Add some padding for the nav-bar.
-  padding-top: 56px;
+  padding-top: 64px;
 }
 
 body.sticky-bottom-footer {
-  // Remove padding below footer.
   padding-bottom: 0;
 }
 
 .container {
   max-width: $max-content-width;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
-// Profile
-.profile {
-  img {
-    width: 100%;
+.main-container {
+  flex: 1 0 auto;
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+  }
+
+  .main-container {
+    padding-top: 1.6rem;
   }
 }
 
-// TODO: redefine content layout.
+/* Skip to main content */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 2000;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  background-color: var(--global-theme-color);
+  color: var(--global-hover-text-color);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-decoration: none;
 
-/******************************************************************************
- * Publications
- ******************************************************************************/
+  &:focus {
+    top: 0.75rem;
+    color: var(--global-hover-text-color);
+    text-decoration: none;
+  }
+}
 
-// TODO: redefine publications layout.
-
-/*****************************************************************************
-* Projects
-*****************************************************************************/
-
-// TODO: redefine projects layout.
+/* Accessible focus outlines */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

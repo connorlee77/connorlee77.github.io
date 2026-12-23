@@ -1,0 +1,124 @@
+---
+layout: default
+---
+{% assign entry = page.entry %}
+<article class="pub-detail" itemscope itemtype="https://schema.org/ScholarlyArticle">
+  <nav class="pub-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ '/publications/' | relative_url }}">Research</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ entry.abbr | default: entry.year }}</span>
+  </nav>
+
+  <header class="pub-detail-header">
+    <h1 class="pub-detail-title" itemprop="headline">{{ entry.title }}</h1>
+
+    <div class="pub-detail-authors">
+      {%- for author in entry.author_array -%}
+        {%- assign author_is_self = false -%}
+        {%- assign author_last_name = author.last | remove: '¶' | remove: '&' | remove: '*' | remove: '†' | remove: '^' -%}
+        {%- if site.scholar.last_name contains author_last_name and site.scholar.first_name contains author.first -%}
+          {%- assign author_is_self = true -%}
+        {%- endif -%}
+        {%- if forloop.length > 1 -%}
+          {%- if forloop.first == false -%}
+            {%- if forloop.last and forloop.length == 2 -%}&nbsp;{%- else -%},&nbsp;{%- endif -%}
+          {%- endif -%}
+          {%- if forloop.last -%}and&nbsp;{%- endif -%}
+        {%- endif -%}
+        {%- if author_is_self -%}
+          <em class="author-self">{{- author.first }} {{ author.last -}}</em>
+        {%- else -%}
+          {{- author.first }} {{ author.last -}}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
+    {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
+    {% assign entrytype = '' %}
+    {% assign entrymonth = '' %}
+    {% assign entryyear = '' %}
+    {% if entry.type == 'article' %}
+      {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
+    {% elsif proceedings contains entry.type %}
+      {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
+    {% elsif entry.type == 'phdthesis' %}
+      {% capture entrytype %}<em>Ph.D. Thesis, {{ entry.school }}</em>{% endcapture %}
+    {% elsif thesis contains entry.type %}
+      {% capture entrytype %}<em>{{ entry.school }}</em>{% endcapture %}
+    {% elsif entry.howpublished %}
+      {% capture entrytype %}<em>{{ entry.howpublished }}</em>{% endcapture %}
+    {% endif %}
+    {% if entry.month %}
+      {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
+    {% endif %}
+    {% if entry.year %}
+      {% capture entryyear %}{{ " " }}{{ entry.year }}{% endcapture %}
+    {% endif %}
+    {% assign entrytype_text = entrytype | strip_html | strip %}
+    <div class="pub-detail-venue">
+      {{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}
+      {% if entry.volume != blank %}, Vol. {{ entry.volume }}{% if entry.number != blank %}({{ entry.number }}){% endif %}{% endif %}
+      {% if entry.pages != blank %}, pp. {{ entry.pages }}{% endif %}
+    </div>
+
+    {% if entry.highlight %}
+      <div class="pub-highlight">{{ entry.highlight }}</div>
+    {% endif %}
+
+    <div class="pub-detail-links">
+      {% if entry.arxiv %}
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="pub-link-btn">arXiv</a>
+      {% endif %}
+      {% if entry.html %}
+        <a href="{{ entry.html }}" class="pub-link-btn">{% if entry.type == 'phdthesis' %}Thesis{% elsif entry.type == 'misc' %}Patent{% else %}Paper / HTML{% endif %}</a>
+      {% endif %}
+      {% if entry.doi %}
+        <a href="https://doi.org/{{ entry.doi }}" class="pub-link-btn">DOI</a>
+      {% endif %}
+      {% if entry.code %}
+        <a href="{{ entry.code }}" class="pub-link-btn">Code</a>
+      {% endif %}
+      {% if entry.poster %}
+        {% if entry.poster contains '://' %}
+          <a href="{{ entry.poster }}" class="pub-link-btn">Poster</a>
+        {% else %}
+          <a href="{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}" class="pub-link-btn">Poster</a>
+        {% endif %}
+      {% endif %}
+    </div>
+  </header>
+
+  {% if entry.preview %}
+    <div class="pub-detail-figure">
+      {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
+      {% assign preview_alt = 'Overview figure for ' | append: entry.title %}
+      {% include figure.liquid path=entry_path class="pub-detail-img" alt=preview_alt zoomable=true priority=true %}
+    </div>
+  {% endif %}
+
+  {% if entry.abstract %}
+    <section class="pub-detail-section" aria-labelledby="heading-abstract">
+      <h2 id="heading-abstract">Abstract</h2>
+      <p itemprop="description">{{ entry.abstract }}</p>
+    </section>
+  {% endif %}
+
+  <section class="pub-detail-section" aria-labelledby="heading-bibtex">
+    <div class="bibtex-header">
+      <h2 id="heading-bibtex">Citation (BibTeX)</h2>
+      <button type="button" class="copy-bibtex-btn" aria-label="Copy BibTeX to clipboard">
+        <span>Copy</span>
+      </button>
+    </div>
+    <div class="pub-drawer pub-drawer--bibtex pub-drawer--inline">
+      <pre class="bibtex-code"><code>{{- entry.bibtex | hideCustomBibtex | strip -}}</code></pre>
+    </div>
+  </section>
+
+  <p class="pub-detail-back">
+    <a href="{{ '/publications/' | relative_url }}">&larr; Back to all publications</a>
+  </p>
+</article>

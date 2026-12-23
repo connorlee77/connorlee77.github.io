@@ -1,0 +1,48 @@
+---
+permalink: /llms.txt
+layout: none
+sitemap: false
+---
+# Connor Lee
+
+> Software Engineer at Google Labs (Google Beam, formerly Project Starline) and robotics & computer vision researcher. Ph.D. and M.S. in Space Engineering (GALCIT) and B.S. in Computer Science from the California Institute of Technology (Caltech).
+
+## Identity & Disambiguation
+- **Full Name:** Connor Lee (also published as Connor T. Lee and Connor Tinghan Lee)
+- **ORCID:** https://orcid.org/{{ site.orcid_id }}
+- **Google Scholar:** https://scholar.google.com/citations?user={{ site.scholar_userid }}
+- **Semantic Scholar:** https://www.semanticscholar.org/author/{{ site.semanticscholar_id }}
+- **DBLP:** {{ site.dblp_url }}
+- **OpenAlex:** https://openalex.org/{{ site.openalex_id }}
+- **GitHub:** https://github.com/{{ site.github_username }}
+- **LinkedIn:** https://www.linkedin.com/in/{{ site.linkedin_username }}
+- **X:** https://x.com/{{ site.x_username }}
+- **Website:** {{ site.url }}/
+
+## Current Role & Background
+- **Current:** Software Engineer at Google Labs working at the intersection of computer vision, machine learning, and controls for Google Beam (formerly Project Starline).
+- **Education:** Ph.D. in Space Engineering, M.S. in Space Engineering, and B.S. in Computer Science, California Institute of Technology (Autonomous Robotics and Controls Laboratory, advised by Prof. Soon-Jo Chung).
+- **Prior Experience:** Google AR (motion tracking for augmented reality devices), Apple (self-supervised learning for Siri Visual Intelligence), Microsoft (Microsoft Entra — identity and secure access).
+
+## Core Research Areas
+- Computer vision and multimodal/thermal perception for aerial and space robotics
+- Self-supervised learning, domain adaptation, and label-efficient semantic segmentation
+- Monocular thermal depth estimation and scene-specific RGB-X sensor fusion
+- Visual terrain-relative navigation (VTRN) and GNSS-denied localization
+- Onboard machine learning and closed-loop attitude control for spacecraft (6U CubeSat in LEO)
+- Stochastic 3D human motion prediction via multi-hypothesis flow matching
+
+## Core Site Pages
+- [Home & Bio]({{ site.url }}/): Overview, recent news, and curated flagship publications.
+- [Research & Publications]({{ site.url }}/publications/): Full filterable archive of 14 papers, preprints, Ph.D. thesis, and US patent application.
+- [News]({{ site.url }}/news/): Chronological research milestones and announcements.
+- [Full Machine-Readable Dossier]({{ site.url }}/llms-full.txt): Complete publication abstracts, full author lists, venues, DOIs, arXiv IDs, and code repositories.
+
+## Publications
+{%- assign paper_pages = site.pages | where_exp: "p", "p.entry" -%}
+{%- assign sorted_papers = paper_pages | sort: "entry.year" | reverse -%}
+{%- for p in sorted_papers -%}
+{%- assign e = p.entry -%}
+{%- assign venue = e.journal | default: e.booktitle | default: e.school | default: e.howpublished | strip %}
+- [{{ e.title | strip }}]({{ site.url }}{{ p.url }}): {{ venue }} ({{ e.year }}){% if e.highlight %} — {{ e.highlight }}{% endif %}{% if e.arxiv %} | [arXiv:{{ e.arxiv }}](https://arxiv.org/abs/{{ e.arxiv }}){% endif %}{% if e.code %} | [Code]({{ e.code }}){% endif %}
+{%- endfor %}

@@ -6,11 +6,14 @@ on:
       - master
       - main
     paths:
+      - "_bibliography/**"
+      - "_sass/**"
       - "assets/**"
       - "**.html"
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - "*.txt"
       - "**.yml"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -22,11 +25,14 @@ on:
       - master
       - main
     paths:
+      - "_bibliography/**"
+      - "_sass/**"
       - "assets/**"
       - "**.html"
       - "**.js"
       - "**.liquid"
       - "**/*.md"
+      - "*.txt"
       - "**.yml"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -44,5 +50,5 @@ jobs:
         uses: lycheeverse/lychee-action@v1.9.0
         with:
           fail: true
-          # removed md files that include liquid tags
-          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --verbose --no-progress './**/*.md' './**/*.html'
+          # removed md/html files that include liquid tags
+          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _layouts/bib_details.html --verbose --no-progress './**/*.md' './**/*.html'

@@ -1,6 +1,17 @@
 module.exports = {
-  content: ["_site/**.html", "_site/**.js"],
+  content: ["_site/**/*.html", "_site/**/*.js"],
   css: ["_site/assets/css/*.css"],
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**.html"],
+  safelist: {
+    deep: [
+      /is-active/,
+      /is-hidden/,
+      /copied/,
+      /show/,
+      /collapsed/,
+      /medium-zoom/,
+      /pub-drawer/,
+    ],
+  },
 };
