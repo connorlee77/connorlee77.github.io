@@ -6,39 +6,17 @@ on:
       - master
       - main
     paths:
-      - "_bibliography/**"
-      - "_sass/**"
-      - "assets/**"
-      - "**.html"
-      - "**.js"
-      - "**.liquid"
-      - "**/*.md"
-      - "*.txt"
-      - "**.yml"
-      - "!.github/workflows/axe.yml"
-      - "!.github/workflows/deploy-docker-tag.yml"
-      - "!.github/workflows/deploy-image.yml"
-      - "!.github/workflows/docker-slim.yml"
-      - "!.github/workflows/prettier.yml"
+      - "_pages/**"
+      - "_news/**"
+      - ".github/workflows/broken-links.yml"
   pull_request:
     branches:
       - master
       - main
     paths:
-      - "_bibliography/**"
-      - "_sass/**"
-      - "assets/**"
-      - "**.html"
-      - "**.js"
-      - "**.liquid"
-      - "**/*.md"
-      - "*.txt"
-      - "**.yml"
-      - "!.github/workflows/axe.yml"
-      - "!.github/workflows/deploy-docker-tag.yml"
-      - "!.github/workflows/deploy-image.yml"
-      - "!.github/workflows/docker-slim.yml"
-      - "!.github/workflows/prettier.yml"
+      - "_pages/**"
+      - "_news/**"
+      - ".github/workflows/broken-links.yml"
 
 jobs:
   link-checker:
@@ -50,5 +28,4 @@ jobs:
         uses: lycheeverse/lychee-action@v1.9.0
         with:
           fail: true
-          # check links in active site markdown pages and news
           args: --exclude-path _pages/404.md --verbose --no-progress './_pages/**/*.md' './_news/**/*.md'

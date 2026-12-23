@@ -18,7 +18,11 @@
 {%- assign page_canonical = page.url | replace: 'index.html', '' | absolute_url -%}
 
 {%- if page.entry -%}
-  {%- assign meta_title = page.entry.title | strip | append: ' | ' | append: full_name -%}
+  {%- if page.entry.abbr != blank and page.entry.year != blank -%}
+    {%- assign meta_title = page.entry.title | strip | append: ' (' | append: page.entry.abbr | append: ' ' | append: page.entry.year | append: ') | ' | append: full_name -%}
+  {%- else -%}
+    {%- assign meta_title = page.entry.title | strip | append: ' | ' | append: full_name -%}
+  {%- endif -%}
   {%- if page.entry.abstract != blank -%}
     {%- assign meta_description = page.entry.abstract | strip_newlines | strip | truncate: 160 -%}
   {%- else -%}

@@ -81,6 +81,9 @@ layout: default
       {% if entry.code %}
         <a href="{{ entry.code }}" class="pub-link-btn">Code</a>
       {% endif %}
+      {% if entry.website %}
+        <a href="{{ entry.website }}" class="pub-link-btn">Website</a>
+      {% endif %}
       {% if entry.poster %}
         {% if entry.poster contains '://' %}
           <a href="{{ entry.poster }}" class="pub-link-btn">Poster</a>

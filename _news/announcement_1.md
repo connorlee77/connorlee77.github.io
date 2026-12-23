@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: none
 date: 2023-11-28
 inline: true
 ---

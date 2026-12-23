@@ -32,14 +32,14 @@ sitemap: false
 - Onboard machine learning and closed-loop attitude control for spacecraft (6U CubeSat in LEO)
 - Stochastic 3D human motion prediction via multi-hypothesis flow matching
 
+{%- assign paper_pages = site.pages | where_exp: "p", "p.entry" -%}
 ## Core Site Pages
-- [Home & Bio]({{ site.url }}/): Overview, recent news, and curated flagship publications.
-- [Research & Publications]({{ site.url }}/publications/): Full filterable archive of 14 papers, preprints, Ph.D. thesis, and US patent application.
+- [Home & Bio]({{ site.url }}/): Overview, recent news, curated flagship publications, and academic service.
+- [Research & Publications]({{ site.url }}/publications/): Full filterable archive of {{ paper_pages.size }} papers, preprints, Ph.D. thesis, and US patent application.
 - [News]({{ site.url }}/news/): Chronological research milestones and announcements.
 - [Full Machine-Readable Dossier]({{ site.url }}/llms-full.txt): Complete publication abstracts, full author lists, venues, DOIs, arXiv IDs, and code repositories.
 
 ## Publications
-{%- assign paper_pages = site.pages | where_exp: "p", "p.entry" -%}
 {%- assign sorted_papers = paper_pages | sort: "entry.year" | reverse -%}
 {%- for p in sorted_papers -%}
 {%- assign e = p.entry -%}
