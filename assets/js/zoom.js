@@ -1,1 +1,1 @@
-$(document).ready(function(){medium_zoom=mediumZoom("[data-zoomable]",{background:getComputedStyle(document.documentElement).getPropertyValue("--global-bg-color")+"ee"})});
+document.addEventListener("DOMContentLoaded",()=>{if("undefined"==typeof mediumZoom)return;const e=getComputedStyle(document.documentElement).getPropertyValue("--global-bg-color").trim();window.medium_zoom=mediumZoom("[data-zoomable]",{background:e?`${e}ee`:"rgba(0, 0, 0, 0.85)",margin:24})});

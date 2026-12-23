@@ -1,0 +1,50 @@
+# Connor Lee
+
+> Software Engineer at Google Labs (Google Beam, formerly Project Starline) and robotics & computer vision researcher. Ph.D. and M.S. in Space Engineering (GALCIT) and B.S. in Computer Science from the California Institute of Technology (Caltech).
+
+## Identity & Disambiguation
+- **Full Name:** Connor Lee (also published as Connor T. Lee and Connor Tinghan Lee)
+- **ORCID:** https://orcid.org/0000-0002-5008-4092
+- **Google Scholar:** https://scholar.google.com/citations?user=tNEn4WEAAAAJ
+- **Semantic Scholar:** https://www.semanticscholar.org/author/Connor-T.-Lee/35547621
+- **DBLP:** https://dblp.org/pid/301/1695.html
+- **OpenAlex:** https://openalex.org/A5013701208
+- **GitHub:** https://github.com/connorlee77
+- **LinkedIn:** https://www.linkedin.com/in/connorlee77
+- **X:** https://x.com/connortlee
+- **Website:** https://connorlee77.github.io/
+
+## Current Role & Background
+- **Current:** Software Engineer at Google Labs working at the intersection of computer vision, machine learning, and controls for Google Beam (formerly Project Starline).
+- **Education:** Ph.D. in Space Engineering, M.S. in Space Engineering, and B.S. in Computer Science, California Institute of Technology (Autonomous Robotics and Controls Laboratory, advised by Prof. Soon-Jo Chung).
+- **Prior Experience:** Google AR (motion tracking for augmented reality devices), Apple (self-supervised learning for Siri Visual Intelligence), Microsoft (Microsoft Entra — identity and secure access).
+
+## Core Research Areas
+- Computer vision and multimodal/thermal perception for aerial and space robotics
+- Self-supervised learning, domain adaptation, and label-efficient semantic segmentation
+- Monocular thermal depth estimation and scene-specific RGB-X sensor fusion
+- Visual terrain-relative navigation (VTRN) and GNSS-denied localization
+- Onboard machine learning and closed-loop attitude control for spacecraft (6U CubeSat in LEO)
+- Stochastic 3D human motion prediction via multi-hypothesis flow matching
+
+## Core Site Pages
+- [Home & Bio](https://connorlee77.github.io/): Overview, recent news, and curated flagship publications.
+- [Research & Publications](https://connorlee77.github.io/publications/): Full filterable archive of 14 papers, preprints, Ph.D. thesis, and US patent application.
+- [News](https://connorlee77.github.io/news/): Chronological research milestones and announcements.
+- [Full Machine-Readable Dossier](https://connorlee77.github.io/llms-full.txt): Complete publication abstracts, full author lists, venues, DOIs, arXiv IDs, and code repositories.
+
+## Publications
+- [Systems and Methods for Automated Semantic Segmentation and Label Generation](https://connorlee77.github.io/publications/automated-semantic-segmentation-patent/): US Patent App. 19/178,705 (US20260162449A1) (2026)
+- [Learning in Orbit: Onboard Training and Closed-Loop Attitude Control with a Thermal Segmentation Model on a Spacecraft](https://connorlee77.github.io/publications/learning-in-orbit/): arXiv preprint arXiv:2610.19122 (2026) | [arXiv:2610.19122](https://arxiv.org/abs/2610.19122)
+- [VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching](https://connorlee77.github.io/publications/voronoiflow/): arXiv preprint arXiv:2612.32426 (2026) | [arXiv:2612.32426](https://arxiv.org/abs/2612.32426)
+- [MonoTher-Depth: Enhancing Thermal Depth Estimation via Confidence-Aware Distillation](https://connorlee77.github.io/publications/monother-depth/): IEEE Robotics and Automation Letters (2025) | [arXiv:2504.16127](https://arxiv.org/abs/2504.16127) | [Code](https://github.com/ZuoJiaxing/monother_depth)
+- [RGB-X Object Detection via Scene-Specific Fusion Modules](https://connorlee77.github.io/publications/rgbx-scene-specific-fusion/): Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (2024) | [arXiv:2310.19372](https://arxiv.org/abs/2310.19372) | [Code](https://github.com/dsriaditya999/RGBXFusion)
+- [Caltech Aerial RGB-Thermal Dataset in the Wild](https://connorlee77.github.io/publications/caltech-aerial-rgbt-dataset/): European Conference on Computer Vision (ECCV) (2024) | [arXiv:2403.08997](https://arxiv.org/abs/2403.08997) | [Code](https://github.com/aerorobotics/caltech-aerial-rgbt-dataset)
+- [Semantics from Space: Satellite-Guided Thermal Semantic Segmentation Annotation for Aerial Field Robots](https://connorlee77.github.io/publications/semantics-from-space/): IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2024) | [arXiv:2403.14056](https://arxiv.org/abs/2403.14056) | [Code](https://github.com/connorlee77/aerial-auto-segment)
+- [Learning-Based Perception for Robotics in Suboptimal Data Landscapes](https://connorlee77.github.io/publications/phd-thesis-suboptimal-data-landscapes/): California Institute of Technology (2024)
+- [Vision-Based Detection of Uncooperative Targets and Components on Small Satellites](https://connorlee77.github.io/publications/small-satellite-target-detection/): Small Satellite Conference (2024) | [arXiv:2408.12084](https://arxiv.org/abs/2408.12084)
+- [Self-Supervised Landmark Discovery for Terrain-Relative Navigation](https://connorlee77.github.io/publications/self-supervised-landmark-discovery/): ICRA Workshop on Unconventional spatial representations: Opportunities for robotics (2023)
+- [Unsupervised RGB-to-Thermal Domain Adaptation via Multi-Domain Attention Network](https://connorlee77.github.io/publications/thermal-uda-attention/): IEEE International Conference on Robotics and Automation (ICRA) (2023) | [arXiv:2210.04367](https://arxiv.org/abs/2210.04367) | [Code](https://github.com/ganlumomo/thermal-uda-attention)
+- [Online Self-Supervised Thermal Water Segmentation for Aerial Vehicles](https://connorlee77.github.io/publications/thermal-water-segmentation/): IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2023) — IROS Best Paper Award on Agri-Robotics (Finalist) | [arXiv:2307.09027](https://arxiv.org/abs/2307.09027) | [Code](https://github.com/connorlee77/uav-thermal-water-segmentation)
+- [A Seasonally Invariant Deep Transform for Visual Terrain-Relative Navigation](https://connorlee77.github.io/publications/seasonally-invariant-vtrn/): Science Robotics (2021) | [Code](https://github.com/connorlee77/seasonally-invariant-image-transform)
+- [Vision-based Obstacle Avoidance for Micro Air Vehicles using an Egocylindrical Depth Map](https://connorlee77.github.io/publications/egocylindrical-obstacle-avoidance/): International Symposium on Experimental Robotics (2016)
