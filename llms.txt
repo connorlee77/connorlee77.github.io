@@ -25,11 +25,9 @@
 - Monocular thermal depth estimation and scene-specific RGB-X sensor fusion
 - Visual terrain-relative navigation (VTRN) and GNSS-denied localization
 - Onboard machine learning and closed-loop attitude control for spacecraft (6U CubeSat in LEO)
-- Stochastic 3D human motion prediction via multi-hypothesis flow matching
-
-## Core Site Pages
-- [Home & Bio](https://connorlee77.github.io/): Overview, recent news, and curated flagship publications.
-- [Research & Publications](https://connorlee77.github.io/publications/): Full filterable archive of 14 papers, preprints, Ph.D. thesis, and US patent application.
+- Stochastic 3D human motion prediction via multi-hypothesis flow matching## Core Site Pages
+- [Home & Bio](https://connorlee77.github.io/): Overview, recent news, curated flagship publications, and academic service.
+- [Research & Publications](https://connorlee77.github.io/publications/): Full filterable archive of 15 papers, preprints, Ph.D. thesis, and US patent application.
 - [News](https://connorlee77.github.io/news/): Chronological research milestones and announcements.
 - [Full Machine-Readable Dossier](https://connorlee77.github.io/llms-full.txt): Complete publication abstracts, full author lists, venues, DOIs, arXiv IDs, and code repositories.
 
@@ -38,6 +36,7 @@
 - [Learning in Orbit: Onboard Training and Closed-Loop Attitude Control with a Thermal Segmentation Model on a Spacecraft](https://connorlee77.github.io/publications/learning-in-orbit/): arXiv preprint arXiv:2610.19122 (2026) | [arXiv:2610.19122](https://arxiv.org/abs/2610.19122)
 - [VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching](https://connorlee77.github.io/publications/voronoiflow/): arXiv preprint arXiv:2612.32426 (2026) | [arXiv:2612.32426](https://arxiv.org/abs/2612.32426)
 - [MonoTher-Depth: Enhancing Thermal Depth Estimation via Confidence-Aware Distillation](https://connorlee77.github.io/publications/monother-depth/): IEEE Robotics and Automation Letters (2025) | [arXiv:2504.16127](https://arxiv.org/abs/2504.16127) | [Code](https://github.com/ZuoJiaxing/monother_depth)
+- [Vision-Based Detection of Uncooperative Targets and Components on Small Satellites](https://connorlee77.github.io/publications/small-satellite-target-detection-rss/): Space Robotics Workshop at the Robotics: Science and Systems Conference (RSS) (2025) — RSS Space Robotics Workshop Best Paper Award | [arXiv:2408.12084](https://arxiv.org/abs/2408.12084)
 - [RGB-X Object Detection via Scene-Specific Fusion Modules](https://connorlee77.github.io/publications/rgbx-scene-specific-fusion/): Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (2024) | [arXiv:2310.19372](https://arxiv.org/abs/2310.19372) | [Code](https://github.com/dsriaditya999/RGBXFusion)
 - [Caltech Aerial RGB-Thermal Dataset in the Wild](https://connorlee77.github.io/publications/caltech-aerial-rgbt-dataset/): European Conference on Computer Vision (ECCV) (2024) | [arXiv:2403.08997](https://arxiv.org/abs/2403.08997) | [Code](https://github.com/aerorobotics/caltech-aerial-rgbt-dataset)
 - [Semantics from Space: Satellite-Guided Thermal Semantic Segmentation Annotation for Aerial Field Robots](https://connorlee77.github.io/publications/semantics-from-space/): IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2024) | [arXiv:2403.14056](https://arxiv.org/abs/2403.14056) | [Code](https://github.com/connorlee77/aerial-auto-segment)
