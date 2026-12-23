@@ -59,3 +59,8 @@ Connor Lee is a Software Engineer at Google Labs working at the intersection of 
 {%- for item in news_items %}
 - **{{ item.date | date: '%Y-%m-%d' }}:** {{ item.content | strip_html | strip_newlines | strip }}
 {%- endfor %}
+
+## Academic Service (Peer Reviewer)
+{%- for venue in site.data.service.reviewing %}
+- {{ venue }}
+{%- endfor %}

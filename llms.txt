@@ -46,3 +46,8 @@ sitemap: false
 {%- assign venue = e.journal | default: e.booktitle | default: e.school | default: e.howpublished | strip %}
 - [{{ e.title | strip }}]({{ site.url }}{{ p.url }}): {{ venue }} ({{ e.year }}){% if e.highlight %} — {{ e.highlight }}{% endif %}{% if e.arxiv %} | [arXiv:{{ e.arxiv }}](https://arxiv.org/abs/{{ e.arxiv }}){% endif %}{% if e.code %} | [Code]({{ e.code }}){% endif %}
 {%- endfor %}
+
+## Academic Service (Peer Reviewer)
+{%- for venue in site.data.service.reviewing %}
+- {{ venue }}
+{%- endfor %}

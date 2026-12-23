@@ -406,6 +406,42 @@ img {
 }
 
 /*******************************************************************************
+ * Academic Service
+ ******************************************************************************/
+
+.service-row {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.service-label {
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  color: var(--global-text-muted);
+  white-space: nowrap;
+}
+
+.service-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 576px) {
+  .service-row {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
+
+/*******************************************************************************
  * Page Header (Research, News)
  ******************************************************************************/
 
