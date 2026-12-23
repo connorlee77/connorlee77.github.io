@@ -251,7 +251,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "llms.txt", "llms-full.txt"]
+  exclude: ["robots.txt", "llms.txt", "llms-full.txt", "sitemap.xml", "feed.xml"]
   uglifier_args:
     harmony: true
 
