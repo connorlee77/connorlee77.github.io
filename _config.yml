@@ -158,7 +158,7 @@ scholar:
   order: descending
 
 filtered_bibtex_keywords:
-  [abbr, abstract, altmetric, arxiv, bibtex_show, blog, code, highlight, html, pdf, poster, preview, selected, slides, slug, supp, tags, video, website]
+  [abbr, abstract, altmetric, arxiv, bibtex_show, blog, code, highlight, highlight_url, html, pdf, poster, preview, selected, slides, slug, supp, tags, video, website]
 
 max_author_limit: 6
 enable_publication_thumbnails: true

@@ -65,7 +65,13 @@ layout: default
     </div>
 
     {% if entry.highlight %}
-      <div class="pub-highlight">{{ entry.highlight }}</div>
+      <div class="pub-highlight">
+        {% if entry.highlight_url %}
+          <a href="{{ entry.highlight_url }}">{{ entry.highlight }}</a>
+        {% else %}
+          {{ entry.highlight }}
+        {% endif %}
+      </div>
     {% endif %}
 
     <div class="pub-detail-links">
