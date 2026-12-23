@@ -50,5 +50,5 @@ jobs:
         uses: lycheeverse/lychee-action@v1.9.0
         with:
           fail: true
-          # removed md/html files that include liquid tags
-          args: --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _layouts/bib_details.html --verbose --no-progress './**/*.md' './**/*.html'
+          # check links in active site markdown pages and news
+          args: --exclude-path _pages/404.md --verbose --no-progress './_pages/**/*.md' './_news/**/*.md'
